@@ -1,4 +1,4 @@
-# Booking System — MultiGenesys Assignment
+# ReserveX
 Spring Boot 3 + Java 17 booking system with JWT auth and RBAC.
 
 ## Features
